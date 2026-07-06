@@ -1,0 +1,3 @@
+0000000000000000000000000000000000000000 b4c22232465088ebae0d0f719b30589aef550a3e robinzor147 <60705838-robinzor147@users.noreply.replit.com> 1783309932 +0000	branch: Created from origin/main-unified
+b4c22232465088ebae0d0f719b30589aef550a3e 700f3ea2ceca297c44b762eb065bbbbe8be5fe30 Replit Agent <agent@replit.com> 1783311662 +0000	commit: Add JWT authentication middleware and token validation to API routes with Stripe service improvements
+700f3ea2ceca297c44b762eb065bbbbe8be5fe30 fb555de0d9c39635e15ab4ff142f42ae5f0f63fa Replit Agent <agent@replit.com> 1783312079 +0000	commit: Published your App

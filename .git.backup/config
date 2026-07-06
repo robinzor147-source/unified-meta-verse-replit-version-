@@ -1,0 +1,18 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+[remote "gitsafe-backup"]
+	url = git://gitsafe:5418/backup.git
+	fetch = +refs/heads/*:refs/remotes/gitsafe-backup/*
+	skipFetchAll = true
+	lfsurl = http://gitsafe:5419
+[lfs "http://gitsafe:5419"]
+	locksverify = false
+[remote "old-origin"]
+	url = https://github.com/robinzor147-source/unified-meta-verse-replit-version-
+	fetch = +refs/heads/*:refs/remotes/old-origin/*
+[remote "origin"]
+	url = https://github.com/robinzor147-source/unified-meta-verse-replit-version-.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
